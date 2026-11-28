@@ -227,7 +227,7 @@ footer a:hover { color: var(--primary); }
     height: auto;
     margin: 0;
 }
-.highlight-row > img:last-child {
+.highlight-row > a:last-child {
     justify-self: end;
 }
 .highlight-text {

@@ -162,6 +162,9 @@ form {
     width: 60%;
     padding: 1em;
 }
+label {
+    line-height: 2em;
+}
 .checkbox-option {
     display: flex;
     align-items: center;
@@ -287,6 +290,11 @@ footer a:hover { color: var(--primary); }
 #videotext h2 {
     margin-top: 0;
 }
+#formHeader {
+    margin: 0 auto;
+    width: 60%;
+    text-align: center;
+}
 @media (max-width: 1200px) {
     #wrapper {
         width: 100%;
@@ -338,6 +346,9 @@ footer a:hover { color: var(--primary); }
         text-shadow: 0.5px 0.5px var(--accent);
         font-size: 1em;
     }
+    .checkbox-option input[type="checkbox"] {
+        scale: 1.5;
+    }
     .gallery figure {
         width: 150px;
         position: relative;
@@ -366,8 +377,6 @@ footer a:hover { color: var(--primary); }
         max-width: 500px;
     }
     footer li {
-        background-color: #69151f;
-        border: 1.5px solid var(--background);
         padding: 0.5em 0;
     }
 }
@@ -500,6 +509,9 @@ footer a:hover { color: var(--primary); }
         grid-gap: 1em;
         grid-template-columns: 6em 1fr;
         width: 100%;
+    }
+    .checkbox-option input[type="checkbox"] {
+        scale: 2.5;
     }
     footer ul {
         padding: 0;
